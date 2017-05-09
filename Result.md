@@ -7,7 +7,7 @@ The kNN method is based on the matlab function 'knnsearch'. The mean error and t
 |---|---|---|
 |without headpose|7.64 ± 3.97 |7.47 ± 3.98|
 
-Here adding head pose when using kNN method will not help according to our experiments, and one possible reason is as follows. The way we consider the head pose it to directly concatenate it to the 15-D feature. However, the head pose and the 15-D feature may be not in the same scale. As a result, directly calculating the Euclidean between 18-D features when applying kNN is not reasonble. In other words, if we want to apply head pose to the kNN method, we need to search for another measure of the distance between 18-D features, which may be done in our future work.
+Here adding head pose when using kNN method will not help according to our experiments, and one possible reason is as follows. The way we consider the head pose it to directly concatenate it to the 15-D feature. However, the head pose and the 15-D feature may be not in the same scale. As a result, directly calculating the Euclidean distance between 18-D features when applying kNN is not reasonble. In other words, if we want to apply head pose to the kNN method, we need to search for another measure of the distance between 18-D features, which may be done in our future work.
 
 ### 2.Linear Regression 
 This is a quite simple method since it is related to the matrix opertaion. The result of it is:
