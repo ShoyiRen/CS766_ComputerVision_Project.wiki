@@ -39,7 +39,7 @@ Here comes the decision. According to the paper, we would like to choose the bou
 
 ### 5. Subdivide the cropped image
 
-The Figure 5 is the crooped image based on the green bounding box. Further, to get the 15-D appearance feature, we need to subdivide the cropped image in to a 3x5 grid evenly, just as showed in Figure 6
+The Figure 5 is the crooped image based on the green bounding box. Further, to get the 15-D appearance feature, we need to subdivide the cropped image into a 3x5 grid evenly, just as showed in Figure 6
 
 ![Cropped img](https://github.com/ShoyiRen/CS766_ComputerVision_Project/blob/master/wiki%20imgs/cropped_img.png)   Figure 5
 
