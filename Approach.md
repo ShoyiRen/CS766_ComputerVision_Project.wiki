@@ -11,7 +11,7 @@ This iamge is an example left eye image/flipped right eye image in the dataset.
 
 ### 2. Do the bilateral filtering on the image
 
-According to the paper, the image should be bilateral filtered before the other steps. We take advantages of the codes in [this page](http://www.mathworks.com/matlabcentral/fileexchange/56158-fast-and-accurate-bilateral-filtering), which is based on the paper [Fast and Provably Accurate Bilateral Filtering](https://arxiv.org/abs/1603.08109).
+According to the paper, the image should be bilateral filtered before the other steps. We take advantages of the codes in [this page](http://www.mathworks.com/matlabcentral/fileexchange/56158-fast-and-accurate-bilateral-filtering), which is based on the paper [Chaudhury 2016](https://arxiv.org/abs/1603.08109).
 
 ![Bilateral image](https://github.com/ShoyiRen/CS766_ComputerVision_Project/blob/master/wiki%20imgs/bilateral_img.png) Figure 2
 
