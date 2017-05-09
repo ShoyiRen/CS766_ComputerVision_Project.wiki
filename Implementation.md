@@ -1,7 +1,7 @@
 # MATLAB Implementation
 ## Feature Extraction
 
-We have introduced the details of feature extraction in [Approach](https://github.com/ShoyiRen/CS766_ComputerVision_Project/wiki/Approach) part. In practice, the gaze and head pose informations are extracted from the data set together with the features. 
+We have introduced the details of feature extraction in [Approach](https://github.com/ShoyiRen/CS766_ComputerVision_Project/wiki/Approach) part. In practice, the gaze and head pose informations are extracted from the dataset together with the features. 
 
 ## Set Building
 The [MPIIGaze](https://www.mpi-inf.mpg.de/departments/computer-vision-and-multimodal-computing/research/gaze-based-human-computer-interaction/appearance-based-gaze-estimation-in-the-wild-mpiigaze/) dataset is quite large, so it is too expensive to do experiment on the intergratd dataset. Specefically, we randomly choose 1500 features per eye per person. As a result, the set we used is about 1500x2x15 = 45000 large. (Note: person 13 only has 1498 images per eye in MPIIGaze).
