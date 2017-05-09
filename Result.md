@@ -24,7 +24,7 @@ In this method, we use the 'rbf' kernel in matlab function 'fitrsvm' to handle n
 
 | |leave one person out |ten-fold cross validation|
 |---|---|---|
-|without headpose|7.30 ± 3.91 |6.95 ± 3.76|
+|without headpose|7.30 ± 3.91 |6.96 ± 3.76|
 |with headpose|7.20 ± 3.85 |6.64 ± 3.64|
 
 This method is better than the previous two from the perspective of mean error. And, the addition of head pose gives obvious improvements since it can handle non-linear case better.
