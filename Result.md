@@ -31,7 +31,7 @@ This method is better than the previous two from the perspective of mean error. 
 
 
 ### 4. Simplified ALR(Adaptive linear regrssion)
-The ALR is the method used in [Inferring human gaze from appearance via adaptive linear regression](http://ieeexplore.ieee.org/abstract/document/6126237/). As we have said before, it is not suitable to handle large dataset since it needs to solve the convex optimization problem to decide parameters and weights. However, if we presuppose those parameters as that showed in the paper and only use 1/4 dataset, it will only do optimization work to decide weights. In this situation, it will return a comparable result with twice long time as SVR. So, if the time is not taken into consideration, the ALR methods may yield a better result.
+The ALR is the method used in [Lu 2011](http://ieeexplore.ieee.org/abstract/document/6126237/). As we have said before, it is not suitable to handle large dataset since it needs to solve the convex optimization problem to decide parameters and weights. However, if we presuppose those parameters as that showed in the paper and only use 1/4 dataset, it will only do optimization work to decide weights. In this situation, it will return a comparable result with twice long time as SVR. So, if the time is not taken into consideration, the ALR methods may yield a better result.
 
 ### 5. Visualization
 Here we show some results we get using the image in the [MPIIGaze](https://www.mpi-inf.mpg.de/departments/computer-vision-and-multimodal-computing/research/gaze-based-human-computer-interaction/appearance-based-gaze-estimation-in-the-wild-mpiigaze/). To draw the result, we change the 2-D prediction back to the 3-D space and project it onto the x-y plane.
